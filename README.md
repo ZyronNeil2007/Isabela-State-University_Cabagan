@@ -55,7 +55,7 @@ A premium, fully responsive **client-side** web application for generating high-
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stacks
 
 | Layer | Technology |
 |---|---|
@@ -161,7 +161,7 @@ Automatically populate the student form from a photo of any printed ID or regist
 
 ---
 
-## 📋 Changelog
+## 📋 Changelogs
 
 See [CHANGELOG.md](CHANGELOG.md) for the full release history.
 
@@ -202,7 +202,7 @@ Feel free to reach out for collaborations, campus deployment inquiries, or featu
 
 ## 🧑‍💻 Credits & License
 
-Created, designed, and developed by **Zyron Neil**.
+Created, designed, and developed by **Neil**.
 
 ---
-© 2026 Zyron Neil. All rights reserved.
+© 2026 Neil. All rights reserved.
