@@ -101,7 +101,7 @@ Details: [`docs/architecture/ARCHITECTURE.md`](docs/architecture/ARCHITECTURE.md
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Getting Started with this repo 
 
 ### ✅ Prerequisites
 
@@ -125,7 +125,7 @@ Open <http://localhost:8000>. Edit files and refresh — there is no build step.
 1. Run `node scripts/sync-android-assets/sync.js` to refresh the bundled web assets (only needed after changing `web/`).
 2. Open the `android/` directory in Android Studio, sync Gradle and run on a device/emulator (Android 7.0+ / API 24+).
 
-### ✅ Checks before a PR
+### ✅ Checks before a Pull request
 ```bash
 node scripts/validation/check-references.js
 NODE_PATH=$(npm root -g) node scripts/validation/regression.js     # npm i -g playwright
